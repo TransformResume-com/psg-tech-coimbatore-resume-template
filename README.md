@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/psg-tech-coimbatore-resume-template?ref=github)
 
-![PSG Tech Coimbatore Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25a1c-ca16-7780-a908-1465c2fa380a/1796813304627.webp)
+![PSG Tech Coimbatore Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25a1c-ca16-7780-a908-1465c2fa380a/1796813304627.webp)
 
 [Download the sample PDF](psg-tech-coimbatore-resume-template.pdf)
 
